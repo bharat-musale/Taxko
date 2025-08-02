@@ -1,0 +1,266 @@
+/* html{
+    height: -webkit-fill-availabel;
+}
+body{
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    height: 100vh;
+    height: -webkit-fill-availabel;
+    justify-content: center;
+} */
+
+
+.outercontainer {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    height: 100vh;
+    height: -webkit-fill-availabel;
+    justify-content: center;
+}
+
+.maincontainer {
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+    /*old value 4rem*/
+}
+
+.header_otp {
+    margin-bottom: 0rem;
+}
+
+.header a {
+    margin-left: 0.5rem;
+}
+
+
+.port {
+    display: flex;
+    flex-direction: column;
+}
+
+.reset {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: 15vw;
+    margin-bottom: 2vh;
+    text-decoration: underline;
+}
+
+.otpcluster {
+    display: flex;
+    flex-direction: row;
+}
+
+.otpcluster .o {
+    font-size: 95%;
+    font-weight: 500;
+}
+
+.optinp {
+    width: 80%;
+    height: 2.5rem;
+    border-radius: 8px;
+    border: 1px solid gainsboro;
+    box-shadow: 0 6px 3px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19);
+    transition: all 200ms ease-out;
+}
+
+.btnvr {
+    border: none;
+    color: white;
+    width: 5rem;
+    font-weight: bold;
+    height: 2.5rem;
+    font-size: 1.3rem;
+    border-radius: 15px;
+    background-color: #ffd901;
+    box-shadow: 0 6px 3px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19);
+    text-shadow: 1px 4px 4px rgba(0, 0, 0, 0.24);
+}
+
+.otpcluster {
+    margin-bottom: 10%;
+    margin-left: 2rem;
+    width: 75%;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    width: 100vw;
+
+}
+
+
+.form {
+    display: flex;
+    width: 70%;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 3rem;
+    /*old value only 3rem*/
+}
+
+.form_opt {
+    margin: 1rem 3rem;
+}
+
+.form input {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 -4px 3px 0 rgba(0, 0, 0, 0.2), 0 -4px 25px 0 rgba(0, 0, 0, 0.19);
+    height: 3rem;
+}
+
+.login {
+    color: white;
+    background-color: #ffd401;
+    text-shadow: 0px 3px 5px rgb(95, 90, 90);
+    display: flex;
+    font-size: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    height: 25%;
+    border: none;
+    width: 70%;
+    border-radius: 10px;
+    font-family: 'Rubik', sans-serif;
+    box-shadow: 0 5px 3px 0 rgb(0 0 0 / 20%), 0 5px 25px 0 rgb(111 111 111 / 19%);
+}
+
+.labels {
+    text-align: left;
+    font-size: 1.2rem;
+
+}
+
+#social {
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.copyright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.handles {
+    display: flex;
+    flex-direction: column;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+    /*old value 3rem*/
+}
+
+.button_opt {
+    margin-bottom: 0.5rem;
+}
+
+/* button{
+
+    color: white;
+    background-color: #ffd301;
+    text-shadow: 0px 3px 5px rgb(95, 90, 90);
+    display: flex;
+    font-size: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    height: 25%;
+    border: none;
+    width: 70%;
+    border-radius: 10px;
+    font-family: 'Rubik', sans-serif;
+    box-shadow: 0 5px 3px 0 rgb(0 0 0 / 20%), 0 5px 25px 0 rgb(111 111 111 / 19%);
+} */
+.ClientPassImg img {
+    width: 9rem;
+}
+
+.labels {
+    font-family: 'Oswald', sans-serif;
+}
+
+.inputs {
+    justify-content: center;
+}
+
+.handles {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.disabled_fields {
+    pointer-events: none;
+    /* Change the color to indicate it's disabled */
+    /* Add any other styling to indicate it's disabled */
+}
+
+#forgot {
+    color: #ffd401;
+    position: relative;
+    left: 60px;
+    margin-top: 1rem;
+    font-family: 'Noto Serif', serif;
+
+}
+
+#welcome,
+#devs,
+#social {
+    color: #3b3944;
+}
+
+#twitter {
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+}
+
+#devs,
+#social {
+    font-size: 0.7rem;
+    font-family: 'Noto Serif', serif;
+}
+
+#devs {
+    margin-bottom: 0.5rem;
+}
+
+.header h2 {
+    font-family: 'Titillium Web', sans-serif;
+    font-weight: bold;
+    color: #ffd401;
+    letter-spacing: 0.5rem;
+    margin-left: 1rem;
+}
+
+@media (min-width: 768px) {
+    .maincontainer {
+        /* display: none; */
+    }
+}
